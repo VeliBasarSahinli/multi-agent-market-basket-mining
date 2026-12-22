@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Multi-Agent Market Basket Mining"
+abstract: "An LLM-orchestrated multi-agent pipeline that mines association rules from e-commerce transactions and compares hand-written Apriori, Eclat and FP-Growth implementations."
+authors:
+  - given-names: "Veli Başar"
+    family-names: "Şahinli"
+  - given-names: "Recep"
+    family-names: "Karakaya"
+repository-code: "https://github.com/VeliBasarSahinli/multi-agent-market-basket-mining"
+license: MIT
+date-released: 2026-12-23
+keywords:
+  - multi-agent
+  - llm
+  - association-rules
+  - apriori
+  - fp-growth
+  - eclat
+  - market-basket-analysis
