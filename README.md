@@ -9,6 +9,7 @@
 ![LiteLLM](https://img.shields.io/badge/LLM-LiteLLM%20·%20Groq-F55036)
 ![Streamlit](https://img.shields.io/badge/GUI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-430%20passing-2ea44f)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 <img src="docs/screenshots/07_workflow_finished.png" alt="Workflow Runner after a complete run" width="100%">
 
@@ -45,6 +46,8 @@ what happens next, but it never supplies the numbers.
 - [Configuration](#configuration)
 - [Project structure](#project-structure)
 - [Tech stack](#tech-stack)
+- [Authors](#authors)
+- [License](#license)
 
 ---
 
@@ -568,4 +571,29 @@ and Kun Guo (2012), *Data mining for the online retail industry*. CC BY 4.0.
 
 ## Authors
 
-**Veli Başar Şahinli** · **Recep Karakaya**
+This project was designed and built by:
+
+<table>
+  <tr>
+    <td align="center" width="200">
+      <a href="https://github.com/VeliBasarSahinli">
+        <img src="https://github.com/VeliBasarSahinli.png?size=200" width="100" alt="Veli Başar Şahinli"><br>
+        <b>Veli Başar Şahinli</b>
+      </a><br>
+      <sub><a href="https://github.com/VeliBasarSahinli">@VeliBasarSahinli</a></sub>
+    </td>
+    <td align="center" width="200">
+      <a href="https://github.com/Recepkrky">
+        <img src="https://github.com/Recepkrky.png?size=200" width="100" alt="Recep Karakaya"><br>
+        <b>Recep Karakaya</b>
+      </a><br>
+      <sub><a href="https://github.com/Recepkrky">@Recepkrky</a></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE). © 2026 Veli Başar Şahinli, Recep Karakaya.
