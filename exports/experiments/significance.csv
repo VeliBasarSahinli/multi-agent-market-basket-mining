@@ -1,0 +1,5 @@
+test,pair,n_blocks,statistic,p_value,p_holm,median_diff_s,significant_0.05
+Friedman (3 algorithms),all,45,69.378,8.60611157406568e-16,8.60611157406568e-16,,True
+Wilcoxon signed-rank,apriori vs eclat,45,0.0,5.684341886080802e-14,1.7053025658242404e-13,0.1364,True
+Wilcoxon signed-rank,apriori vs fpgrowth,45,395.0,0.16674580084894752,0.16674580084894752,0.0175,False
+Wilcoxon signed-rank,eclat vs fpgrowth,45,0.0,5.176362783871986e-09,1.0352725567743972e-08,-0.1496,True

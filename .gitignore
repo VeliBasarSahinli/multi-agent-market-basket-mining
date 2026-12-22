@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets (LLM API keys etc.)
+.env
+*.key
+
+# Data and run artefacts: re-created by scripts/download_data.py, the agents and the experiments
+data/raw/
+data/cache/
+workspace/
+logs/
+exports/experiments/workspace/
+exports/results/
+
+# Build output and local, unpublished files
+dist/
+_archive/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

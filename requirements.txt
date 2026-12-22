@@ -1,0 +1,20 @@
+# data
+pandas==3.1.1
+numpy==2.5.5
+openpyxl==3.1.5        # reads the .xlsx dataset
+pyarrow==26.0.1        # parquet files in the workspace
+scipy==1.18.1          # Friedman / Wilcoxon tests
+
+# agents + LLM
+smolagents[litellm]==1.26.0
+litellm==1.111.1
+python-dotenv==1.2.4
+
+# GUI + charts
+streamlit==1.67.0
+altair==6.3.0
+matplotlib==3.11.2
+
+# tests (mlxtend is the reference implementation the own algorithms are checked against)
+mlxtend==0.25.0
+pytest==9.2.0

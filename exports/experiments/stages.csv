@@ -1,0 +1,4 @@
+fraction,data_transformation,data_filtering,feature_extraction,outlier_detection,algorithm_execution,evaluation,baskets
+0.1,0.87,0.241,0.184,0.007,1.334,0.026,1541
+0.5,0.87,0.336,0.362,0.04,4.491,0.066,7668
+1.0,0.87,0.374,0.552,0.08,8.013,0.097,15257

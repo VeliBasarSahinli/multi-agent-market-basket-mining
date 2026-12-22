@@ -1,0 +1,8 @@
+agent,workflows,calls,repaired_calls,rejected_calls,llm_seconds,agent_seconds,rate_limit_wait_s,input_tokens_per_call,output_tokens_per_call
+main_agent,4,11.75,1.0,0.0,8.81,155.65,131.6,2710.0,72.0
+data_transformation,4,2.0,1.25,0.75,1.16,2.12,0.0,537.0,33.0
+data_filtering,4,2.0,2.0,0.0,0.77,1.19,0.0,,
+feature_extraction,4,2.0,0.75,0.25,0.87,1.38,0.0,512.0,41.0
+outlier_detection,4,4.0,1.5,1.5,1.82,1.91,0.0,556.0,51.0
+algorithm_execution,4,2.0,1.5,0.75,1.36,5.69,0.0,540.0,58.0
+evaluation,4,2.25,1.5,0.0,1.15,1.27,0.0,1150.0,41.0
